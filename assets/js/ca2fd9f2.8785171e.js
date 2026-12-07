@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[8522],{13259(i){i.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"vscode-extension-guide"}')}}]);
