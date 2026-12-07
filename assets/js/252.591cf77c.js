@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[252],{252(i,a,e){e.d(a,{createArchitectureServices:()=>r.S});var r=e(34561);e(30508)}}]);

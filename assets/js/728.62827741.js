@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[728],{40728(i,n,a){a.d(n,{createCynefinServices:()=>e.t});var e=a(7532);a(30508)}}]);

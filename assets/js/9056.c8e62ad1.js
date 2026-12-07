@@ -1,0 +1,1 @@
+(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[9056],{99056(){}}]);

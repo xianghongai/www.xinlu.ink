@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[7472],{55513(i){i.exports=JSON.parse('{"title":"Recent posts","items":[]}')}}]);

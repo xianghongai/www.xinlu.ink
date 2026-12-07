@@ -1,0 +1,23 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2013_3)">
+<mask id="mask0_2013_3" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-1" y="-1" width="258" height="258">
+<path d="M257 -1H-1V257H257V-1Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_2013_3)">
+<path d="M11 55.7891C11 31.0527 31.0527 11 55.7891 11H128C192.617 11 245 63.3827 245 128V191.984C245 221.264 221.264 245 191.984 245H64.0156C34.7359 245 11 221.264 11 191.984V55.7891Z" fill="#22072B"/>
+<path d="M10 59C10 31.938 31.938 10 59 10H128C193.17 10 246 62.8304 246 128V188C246 220.033 220.033 246 188 246H68C35.9675 246 10 220.033 10 188V59Z" stroke-width="20" stroke="#BF6AFF"/>
+</g>
+<path d="M136.333 79.6667C136.333 77.8986 137.036 76.2029 138.286 74.9526C139.536 73.7024 141.232 73 143 73" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+<path d="M143 119.667C141.232 119.667 139.536 118.964 138.286 117.714C137.036 116.464 136.333 114.768 136.333 113" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+<path d="M183 79.6667C183 77.8986 182.298 76.2029 181.047 74.9526C179.797 73.7024 178.101 73 176.333 73" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+<path d="M183 113C183 114.768 182.298 116.464 181.047 117.714C179.797 118.964 178.101 119.667 176.333 119.667" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+<path d="M63 99.6667L83 119.667L103 99.6667" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+<path d="M83 119.667V86.3333C83 82.7971 84.4048 79.4057 86.9052 76.9052C89.4057 74.4048 92.7971 73 96.3333 73H109.667" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+<path d="M69.6667 146.333H103C106.682 146.333 109.667 149.318 109.667 153V186.333C109.667 190.015 106.682 193 103 193H69.6667C65.9848 193 63 190.015 63 186.333V153C63 149.318 65.9848 146.333 69.6667 146.333Z" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke="#BF6AFF"/>
+</g>
+<defs>
+<clipPath id="clip0_2013_3">
+<rect width="256" height="256" fill="white"/>
+</clipPath>
+</defs>
+</svg>
