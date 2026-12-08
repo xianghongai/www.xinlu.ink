@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[3215],{17646(l){l.exports=JSON.parse('{"tags":[{"label":"web","permalink":"/blog/tags/web","count":1},{"label":"editor","permalink":"/blog/tags/editor","count":1}]}')}}]);
