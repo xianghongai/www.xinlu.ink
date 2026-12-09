@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkxinlu_ink)?globalThis.webpackChunkxinlu_ink:globalThis.webpackChunkxinlu_ink=[]).push([[3294],{90616(a){a.exports=JSON.parse('{"name":"docusaurus-plugin-content-docs","id":"data-ramblings"}')}}]);
