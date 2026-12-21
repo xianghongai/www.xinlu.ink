@@ -572,7 +572,7 @@
 <p>既然鼠标、窗口和可视化应用已经普及了几十年，为什么终端不仅没有被淘汰，反而是开发与运维每天打开频率最高的工具？因为纯文本交互在以下几类高频场景里具备图形界面难以替代的优势：</p>
 <ul>
 <li class=""><strong>远程管理无图形界面的机器</strong>：生产环境的 Linux 服务器、<a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer" class="">Docker</a> 容器、Kubernetes Pod、云虚拟机以及路由器等嵌入式设备，出于节省内存、减少安全攻击面和降低网络带宽的考量，通常根本不安装图形桌面。只要有一条低带宽的文本连接，就能通过终端登录并接管整台机器。</li>
-<li class=""><strong>软件开发、构建与调试</strong>：版本控制（<a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" class="">Git</a>）、包管理、编译打包、单元测试、实时追踪服务日志、检索大仓库源码，乃至近年兴起的命令行 AI 编程工具（如 <a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer" class="">Claude Code</a>、<a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer" class="">Codex CLI</a>、<a href="https://github.com/google-gemini/gemini-cli" target="_blank" rel="noopener noreferrer" class="">Gemini CLI</a>），都以终端作为最直接的交互入口，键盘无需离开主键区即可完成整套研发流。</li>
+<li class=""><strong>软件开发、构建与调试</strong>：版本控制（<a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" class="">Git</a>）、包管理、编译打包、单元测试、实时追踪服务日志、检索大仓库源码，乃至近年兴起的命令行 AI 编程工具（如 <a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer" class="">Claude Code</a>、<a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer" class="">Codex CLI</a>、<a href="https://antigravity.google/docs/overview/" target="_blank" rel="noopener noreferrer" class="">Antigravity CLI</a>），都以终端作为最直接的交互入口，键盘无需离开主键区即可完成整套研发流。</li>
 <li class=""><strong>工具组合与自动化批处理</strong>：图形界面擅长单次直观操作，却不擅长重复几百次相同动作。在终端里，可以通过管道（<code>|</code>）把查找、过滤、转换、打包等小工具自由拼接成一条命令，进一步保存为脚本并放进定时任务或 CI/CD 流水线，实现零人工干预的批处理与自动部署。</li>
 <li class=""><strong>操作可复现、易留痕</strong>：用文字向同事解释「打开某软件 → 点右上角图标 → 切到第三个面板 → 勾选某项」，往往会因为界面改版或系统语言不同而失效；而在终端里，一条命令本身就是精确的操作步骤，既方便写入文档与团队共享，也便于堡垒机或审计系统完整记录操作历史。</li>
 <li class=""><strong>系统底层排障与故障抢救</strong>：当桌面环境崩溃、显卡驱动异常或根分区写满导致无法登录图形界面时，切到系统原生文本控制台（如 Linux 下的 <code>/dev/tty3</code>）或通过串口与救援模式进入终端，往往是清理磁盘、修复配置和抢救系统的最后一道入口。</li>
@@ -694,6 +694,108 @@
 <li class=""><strong>Linux</strong>：桌面默认用 <strong>Konsole</strong>（KDE）或 <strong>GNOME Terminal / Ptyxis</strong>（GNOME）已经很顺手；Wayland 轻量用户选 <strong>foot</strong>，X11 极客选 <strong>st</strong>；看重现代协议与扩展选 <strong>Kitty</strong> 或 <strong>Ghostty</strong>。</li>
 <li class=""><strong>远程运维、串口与移动办公</strong>：需要一站式 SSH、SFTP 和串口管理面板选 <strong>Tabby</strong>；临时免安装操作或受限于堡垒机环境，直接用云厂商 <strong>Web Terminal</strong>；经常在弱网或跨洲链路下连服务器，采用 <strong>本地终端 + Mosh + 远端 <code>tmux</code></strong>。</li>
 <li class=""><strong>现代编辑体验与 AI 辅助</strong>：可以尝试 <strong>Warp</strong>，其块状输出与类编辑器输入框对传统 TTY 习惯依赖不深的用户上手成本更低。</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_NRfn" id="参考资源">参考资源<a href="https://xinlu.ink/blog/terminal-guide/#%E5%8F%82%E8%80%83%E8%B5%84%E6%BA%90" class="hash-link" aria-label="参考资源的直接链接" title="参考资源的直接链接" translate="no"></a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_NRfn" id="历史背景内核机制与协议规范">历史背景、内核机制与协议规范<a href="https://xinlu.ink/blog/terminal-guide/#%E5%8E%86%E5%8F%B2%E8%83%8C%E6%99%AF%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E4%B8%8E%E5%8D%8F%E8%AE%AE%E8%A7%84%E8%8C%83" class="hash-link" aria-label="历史背景、内核机制与协议规范的直接链接" title="历史背景、内核机制与协议规范的直接链接" translate="no"></a></h3>
+<ul>
+<li class=""><a href="https://en.wikipedia.org/wiki/Teletype_Model_33" target="_blank" rel="noopener noreferrer" class="">Teletype Model 33（ASR-33）</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/VT100" target="_blank" rel="noopener noreferrer" class="">DEC VT100</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/Software_flow_control" target="_blank" rel="noopener noreferrer" class="">串口软件流控（Software Flow Control）</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/ASCII" target="_blank" rel="noopener noreferrer" class="">ASCII</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/ANSI_escape_code" target="_blank" rel="noopener noreferrer" class="">ANSI / ECMA-48 转义序列</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/X_Window_System" target="_blank" rel="noopener noreferrer" class="">X Window System（X11）</a></li>
+<li class=""><a href="https://wayland.freedesktop.org/" target="_blank" rel="noopener noreferrer" class="">Wayland</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/Unix_philosophy" target="_blank" rel="noopener noreferrer" class="">Unix 哲学</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/Terminal_multiplexer" target="_blank" rel="noopener noreferrer" class="">终端多路复用器（Terminal Multiplexer）</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/Virtual_console" target="_blank" rel="noopener noreferrer" class="">虚拟控制台（Virtual Console）</a></li>
+<li class=""><a href="https://man7.org/linux/man-pages/man7/pty.7.html" target="_blank" rel="noopener noreferrer" class="">Linux <code>pty(7)</code> 手册（伪终端）</a></li>
+<li class=""><a href="https://learn.microsoft.com/en-us/windows/console/creating-a-pseudoconsole-session" target="_blank" rel="noopener noreferrer" class="">Windows ConPTY 官方文档</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/Line_discipline" target="_blank" rel="noopener noreferrer" class="">行规程（Line Discipline）</a></li>
+<li class=""><a href="https://man7.org/linux/man-pages/man3/termios.3.html" target="_blank" rel="noopener noreferrer" class="">Linux <code>termios(3)</code> 手册</a></li>
+<li class=""><a href="https://man7.org/linux/man-pages/man3/isatty.3.html" target="_blank" rel="noopener noreferrer" class="">Linux <code>isatty(3)</code> 手册</a></li>
+<li class=""><a href="https://man7.org/linux/man-pages/man7/signal.7.html" target="_blank" rel="noopener noreferrer" class="">Linux <code>signal(7)</code> 手册（POSIX 信号）</a></li>
+<li class=""><a href="https://man7.org/linux/man-pages/man5/terminfo.5.html" target="_blank" rel="noopener noreferrer" class="">Linux <code>terminfo(5)</code> 手册</a></li>
+<li class=""><a href="https://invisible-island.net/xterm/ctlseqs/ctlseqs.html" target="_blank" rel="noopener noreferrer" class="">xterm 控制序列手册（含 OSC 52）</a></li>
+<li class=""><a href="https://gist.github.com/egmontkob/eb114294efbcd5adb1944c9f3cb5feda" target="_blank" rel="noopener noreferrer" class="">OSC 8 超链接规范</a></li>
+<li class=""><a href="https://gitlab.freedesktop.org/Per_Bothner/specifications/blob/master/proposals/semantic-prompts.md" target="_blank" rel="noopener noreferrer" class="">OSC 133 语义提示符提案</a></li>
+<li class=""><a href="https://gist.github.com/christianparpart/d8a62cc1ab659194337d73e399004036" target="_blank" rel="noopener noreferrer" class="">Synchronized Output 同步输出规范</a></li>
+<li class=""><a href="https://en.wikipedia.org/wiki/Sixel" target="_blank" rel="noopener noreferrer" class="">Sixel 图像协议</a></li>
+<li class=""><a href="https://sw.kovidgoyal.net/kitty/keyboard-protocol/" target="_blank" rel="noopener noreferrer" class="">Kitty Keyboard Protocol</a></li>
+<li class=""><a href="https://sw.kovidgoyal.net/kitty/graphics-protocol/" target="_blank" rel="noopener noreferrer" class="">Kitty Graphics Protocol</a></li>
+<li class=""><a href="https://mosh.org/mosh-paper.pdf" target="_blank" rel="noopener noreferrer" class="">Mosh SSP 论文（State Synchronization Protocol）</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_NRfn" id="终端模拟器">终端模拟器<a href="https://xinlu.ink/blog/terminal-guide/#%E7%BB%88%E7%AB%AF%E6%A8%A1%E6%8B%9F%E5%99%A8" class="hash-link" aria-label="终端模拟器的直接链接" title="终端模拟器的直接链接" translate="no"></a></h3>
+<ul>
+<li class=""><a href="https://invisible-island.net/xterm/" target="_blank" rel="noopener noreferrer" class="">xterm</a></li>
+<li class=""><a href="http://software.schmorp.de/pkg/rxvt-unicode.html" target="_blank" rel="noopener noreferrer" class="">rxvt-unicode（urxvt）</a></li>
+<li class=""><a href="https://mintty.github.io/" target="_blank" rel="noopener noreferrer" class="">mintty</a></li>
+<li class=""><a href="https://gitlab.gnome.org/GNOME/gnome-terminal" target="_blank" rel="noopener noreferrer" class="">GNOME Terminal</a></li>
+<li class=""><a href="https://gitlab.gnome.org/GNOME/vte" target="_blank" rel="noopener noreferrer" class="">VTE</a></li>
+<li class=""><a href="https://apps.gnome.org/Console/" target="_blank" rel="noopener noreferrer" class="">GNOME Console</a></li>
+<li class=""><a href="https://gitlab.gnome.org/chergert/ptyxis" target="_blank" rel="noopener noreferrer" class="">Ptyxis</a></li>
+<li class=""><a href="https://konsole.kde.org/" target="_blank" rel="noopener noreferrer" class="">Konsole</a></li>
+<li class=""><a href="https://iterm2.com/" target="_blank" rel="noopener noreferrer" class="">iTerm2</a></li>
+<li class=""><a href="https://github.com/microsoft/terminal" target="_blank" rel="noopener noreferrer" class="">Windows Terminal</a></li>
+<li class=""><a href="https://st.suckless.org/" target="_blank" rel="noopener noreferrer" class="">st（suckless）</a></li>
+<li class=""><a href="https://codeberg.org/dnkl/foot" target="_blank" rel="noopener noreferrer" class="">foot</a></li>
+<li class=""><a href="https://alacritty.org/" target="_blank" rel="noopener noreferrer" class="">Alacritty</a></li>
+<li class=""><a href="https://sw.kovidgoyal.net/kitty/" target="_blank" rel="noopener noreferrer" class="">Kitty</a></li>
+<li class=""><a href="https://wezterm.org/" target="_blank" rel="noopener noreferrer" class="">WezTerm</a></li>
+<li class=""><a href="https://ghostty.org/" target="_blank" rel="noopener noreferrer" class="">Ghostty</a></li>
+<li class=""><a href="https://rioterm.com/" target="_blank" rel="noopener noreferrer" class="">Rio</a></li>
+<li class=""><a href="https://tabby.sh/" target="_blank" rel="noopener noreferrer" class="">Tabby</a></li>
+<li class=""><a href="https://www.warp.dev/" target="_blank" rel="noopener noreferrer" class="">Warp</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_NRfn" id="浏览器终端web-标准与开发宿主">浏览器终端、Web 标准与开发宿主<a href="https://xinlu.ink/blog/terminal-guide/#%E6%B5%8F%E8%A7%88%E5%99%A8%E7%BB%88%E7%AB%AFweb-%E6%A0%87%E5%87%86%E4%B8%8E%E5%BC%80%E5%8F%91%E5%AE%BF%E4%B8%BB" class="hash-link" aria-label="浏览器终端、Web 标准与开发宿主的直接链接" title="浏览器终端、Web 标准与开发宿主的直接链接" translate="no"></a></h3>
+<ul>
+<li class=""><a href="https://xtermjs.org/" target="_blank" rel="noopener noreferrer" class="">xterm.js</a></li>
+<li class=""><a href="https://github.com/microsoft/node-pty" target="_blank" rel="noopener noreferrer" class="">node-pty</a></li>
+<li class=""><a href="https://developer.mozilla.org/zh-CN/docs/Web/API/WebSockets_API" target="_blank" rel="noopener noreferrer" class="">MDN WebSocket API</a></li>
+<li class=""><a href="https://webassembly.org/" target="_blank" rel="noopener noreferrer" class="">WebAssembly</a></li>
+<li class=""><a href="https://developer.mozilla.org/zh-CN/docs/Web/API/WebGPU_API" target="_blank" rel="noopener noreferrer" class="">MDN WebGPU API</a></li>
+<li class=""><a href="https://github.com/tsl0922/ttyd" target="_blank" rel="noopener noreferrer" class="">ttyd</a></li>
+<li class=""><a href="https://github.com/sorenisanerd/gotty" target="_blank" rel="noopener noreferrer" class="">GoTTY</a></li>
+<li class=""><a href="https://github.com/butlerx/wetty" target="_blank" rel="noopener noreferrer" class="">Wetty</a></li>
+<li class=""><a href="https://aws.amazon.com/cloudshell/" target="_blank" rel="noopener noreferrer" class="">AWS CloudShell</a></li>
+<li class=""><a href="https://github.com/features/codespaces" target="_blank" rel="noopener noreferrer" class="">GitHub Codespaces</a></li>
+<li class=""><a href="https://kubernetes.io/zh-cn/docs/tasks/debug/debug-application/get-shell-running-container/" target="_blank" rel="noopener noreferrer" class="">Kubernetes Pod Exec 文档</a></li>
+<li class=""><a href="https://www.proxmox.com/" target="_blank" rel="noopener noreferrer" class="">Proxmox</a></li>
+<li class=""><a href="https://cockpit-project.org/" target="_blank" rel="noopener noreferrer" class="">Cockpit</a></li>
+<li class=""><a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer" class="">VS Code</a></li>
+<li class=""><a href="https://www.cursor.com/" target="_blank" rel="noopener noreferrer" class="">Cursor</a></li>
+<li class=""><a href="https://www.jetbrains.com/" target="_blank" rel="noopener noreferrer" class="">JetBrains IDE</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_NRfn" id="远程传输与多路复用">远程传输与多路复用<a href="https://xinlu.ink/blog/terminal-guide/#%E8%BF%9C%E7%A8%8B%E4%BC%A0%E8%BE%93%E4%B8%8E%E5%A4%9A%E8%B7%AF%E5%A4%8D%E7%94%A8" class="hash-link" aria-label="远程传输与多路复用的直接链接" title="远程传输与多路复用的直接链接" translate="no"></a></h3>
+<ul>
+<li class=""><a href="https://www.openssh.com/" target="_blank" rel="noopener noreferrer" class="">OpenSSH</a></li>
+<li class=""><a href="https://mosh.org/" target="_blank" rel="noopener noreferrer" class="">Mosh</a></li>
+<li class=""><a href="https://eternalterminal.dev/" target="_blank" rel="noopener noreferrer" class="">Eternal Terminal（<code>et</code>）</a></li>
+<li class=""><a href="https://www.gnu.org/software/screen/" target="_blank" rel="noopener noreferrer" class="">GNU Screen</a></li>
+<li class=""><a href="https://github.com/tmux/tmux" target="_blank" rel="noopener noreferrer" class="">tmux</a></li>
+<li class=""><a href="https://zellij.dev/" target="_blank" rel="noopener noreferrer" class="">Zellij</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_NRfn" id="shell-与常用命令行工具">Shell 与常用命令行工具<a href="https://xinlu.ink/blog/terminal-guide/#shell-%E4%B8%8E%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%B7%A5%E5%85%B7" class="hash-link" aria-label="Shell 与常用命令行工具的直接链接" title="Shell 与常用命令行工具的直接链接" translate="no"></a></h3>
+<ul>
+<li class=""><a href="https://www.zsh.org/" target="_blank" rel="noopener noreferrer" class="">Zsh</a></li>
+<li class=""><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noopener noreferrer" class="">GNU Bash</a></li>
+<li class=""><a href="https://fishshell.com/" target="_blank" rel="noopener noreferrer" class="">fish</a></li>
+<li class=""><a href="https://www.nushell.sh/" target="_blank" rel="noopener noreferrer" class="">Nushell</a></li>
+<li class=""><a href="https://github.com/PowerShell/PowerShell" target="_blank" rel="noopener noreferrer" class="">PowerShell</a></li>
+<li class=""><a href="https://git-scm.com/" target="_blank" rel="noopener noreferrer" class="">Git</a></li>
+<li class=""><a href="https://www.docker.com/" target="_blank" rel="noopener noreferrer" class="">Docker</a></li>
+<li class=""><a href="https://www.vim.org/" target="_blank" rel="noopener noreferrer" class="">Vim</a></li>
+<li class=""><a href="https://htop.dev/" target="_blank" rel="noopener noreferrer" class="">htop</a></li>
+<li class=""><a href="https://github.com/junegunn/fzf" target="_blank" rel="noopener noreferrer" class="">fzf</a></li>
+<li class=""><a href="https://github.com/BurntSushi/ripgrep" target="_blank" rel="noopener noreferrer" class="">ripgrep（<code>rg</code>）</a></li>
+<li class=""><a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer" class="">Claude Code</a></li>
+<li class=""><a href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer" class="">Codex CLI</a></li>
+<li class=""><a href="https://antigravity.google/docs/overview/" target="_blank" rel="noopener noreferrer" class="">Antigravity CLI</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_NRfn" id="历史配图来源">历史配图来源<a href="https://xinlu.ink/blog/terminal-guide/#%E5%8E%86%E5%8F%B2%E9%85%8D%E5%9B%BE%E6%9D%A5%E6%BA%90" class="hash-link" aria-label="历史配图来源的直接链接" title="历史配图来源的直接链接" translate="no"></a></h3>
+<ul>
+<li class=""><a href="https://commons.wikimedia.org/wiki/File:ASR-33_Teletype_terminal_IMG_1658.jpg" target="_blank" rel="noopener noreferrer" class="">Teletype Model 33 ASR（Wikimedia Commons）</a></li>
+<li class=""><a href="https://commons.wikimedia.org/wiki/File:DEC_VT100_terminal.jpg" target="_blank" rel="noopener noreferrer" class="">DEC VT100（Wikimedia Commons）</a></li>
+<li class=""><a href="https://commons.wikimedia.org/wiki/File:X-Window-System.png" target="_blank" rel="noopener noreferrer" class="">X Window System 与 xterm（Wikimedia Commons）</a></li>
 </ul>]]></content>
         <author>
             <name>XiangHongAi</name>
