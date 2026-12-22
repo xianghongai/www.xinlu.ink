@@ -806,12 +806,13 @@
         <category label="mosh" term="mosh"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[关于编辑器]]></title>
+        <title type="html"><![CDATA[编辑器]]></title>
         <id>https://xinlu.ink/blog/2019/01/25/editor/</id>
         <link href="https://xinlu.ink/blog/2019/01/25/editor/"/>
         <updated>2019-01-25T13:27:46.000Z</updated>
-        <summary type="html"><![CDATA[编辑器之于程序员，好比武器之于士兵，是不可或缺的部分，需要日常调教、熟练掌握。]]></summary>
-        <content type="html"><![CDATA[<p>编辑器之于程序员，好比武器之于士兵，是不可或缺的部分，需要日常调教、熟练掌握。</p>
+        <summary type="html"><![CDATA[2026 年更新：编辑器已经仅是 Code Review 工具了。]]></summary>
+        <content type="html"><![CDATA[<p><strong>2026 年更新：编辑器已经仅是 Code Review 工具了。</strong></p>
+<p>编辑器之于程序员，好比武器之于士兵，是不可或缺的部分，需要日常调教、熟练掌握。</p>
 <h2 class="anchor anchorTargetStickyNavbar_NRfn" id="前话">前话<a href="https://xinlu.ink/blog/2019/01/25/editor/#%E5%89%8D%E8%AF%9D" class="hash-link" aria-label="前话的直接链接" title="前话的直接链接" translate="no"></a></h2>
 <p>我深度使用 Visual Studio Code 和 Sublime Text 3 这两个编辑器，主力 Visual Studio Code，配合使用 Sublime Text 3，稳定轻巧快速，得心应手。</p>
 <p>IDE 用过 VS、JetBrains IDEA &amp; WebStorm、Eclipse；</p>
