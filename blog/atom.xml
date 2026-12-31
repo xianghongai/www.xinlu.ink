@@ -21,7 +21,7 @@
 <p><strong>言归正传</strong>，我就在想，能不能够通过物理设备控制语音输入法，至少别再让我长时间打字，只需要偶尔按一下 Enter 和 Backspace。通过手机肯定是可以的，我以前实现过，并且还可以模拟触摸板。但手机那么大，操作不是很方便，至少能够像遥控一样把握得住，这样能空出一只手去操作键盘。</p>
 <p>社区有通过小米遥控器实现 AI 编程的方案，但是我的需求没那么大，再加上小米遥控器的按钮还是有点多，我没办法盲按。</p>
 <p>我想起来在外面做咨询、培训和讲课，手头有一个诺为的 PPT 翻页笔，能盲按，交互很爽；然后就去问客服，能不能够改按键，把翻页笔的按键改成一组快捷键，或者是某一个功能键，去触发语音输入。我将日常使用的 Windows、Linux、MacOS 三类设备键盘布局统一成 MacOS 的了，几个操作系统上按键交互是一样的；另外，我经常写 Markdown 文档和代码，有把一些标点符号在中文状态下转换成英文字符，对按键设计和操作非常熟悉，只要能改键，就能愉快的使用。</p>
-<img alt="Norwii" width="400" style="max-width:100%">
+<p><img decoding="async" loading="lazy" alt="Norwii" src="https://xinlu.ink/assets/images/voice-input-with-ppt-clicker-3-5d65940f03aa2c1e0027a31e6e0be6b4.jpg" width="600" height="450" class="img_LN5j"></p>
 <p>客服说可以，下载官方的 <a href="https://www.norwii.com/downloads/" target="_blank" rel="noopener noreferrer" class="">Norwii Presenter</a> 自己配置一下。</p>
 <p>于是，安装了 Norwii Presenter，macOS 中开启权限（系统设置 → 隐私与安全性/System Settings → Privacy &amp; Security）：</p>
 <ul>
@@ -30,7 +30,7 @@
 <li class="">辅助功能 / Accessibility</li>
 </ul>
 <p>添加 Norwii Presenter 应用，并开启开关，然后启动并配置。</p>
-<img alt="Norwii Presenter 按键操作流程" width="400" style="max-width:100%">
+<p><img decoding="async" loading="lazy" alt="Norwii Presenter 按键操作流程" src="https://xinlu.ink/assets/images/voice-input-with-ppt-clicker-4fbc27a84bdf311eeee5e4fe745f78ad.png" width="1184" height="2542" class="img_LN5j"></p>
 <p>图：按键操作流程。</p>
 <p>将翻页笔上下两个按钮分别改成 F19 和 F20，安装豆包输入法和微信输入法，然后在输入法配置：关闭长按模式，将免按模式配置成翻页笔上的按键，测试通过，体验非常好。</p>
 <p>另外发现这款 PPT 翻页笔支持 Tab 键和 Enter 键，这一下子非常爽了。我在 Antigravity 里面语音输入完，直接按 Enter 键，发起对话，也就是说，我大部分场景下可以不用按计算机的键盘了。</p>
