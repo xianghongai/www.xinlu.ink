@@ -2,11 +2,48 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://xinlu.ink/blog/</id>
     <title>Blog</title>
-    <updated>2026-12-01T22:58:50.000Z</updated>
+    <updated>2026-12-30T12:30:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://xinlu.ink/blog/"/>
     <subtitle>我认为，人之所以为人，就是因为会制造和使用工具；人的意识、社会的形态，也是因为工具，进而进化，工具塑造人和社会。</subtitle>
     <icon>https://xinlu.ink/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[一支翻页笔，单手盲按完成 AI 对话]]></title>
+        <id>https://xinlu.ink/blog/voice-input-with-ppt-clicker/</id>
+        <link href="https://xinlu.ink/blog/voice-input-with-ppt-clicker/"/>
+        <updated>2026-12-30T12:30:00.000Z</updated>
+        <summary type="html"><![CDATA[TL;DR：把 PPT 翻页笔改成语音输入遥控器:手里握着翻页笔，按一下开始说话，再按 Enter 发送，大部分时候不用把手放到键盘上。]]></summary>
+        <content type="html"><![CDATA[<p>TL;DR：把 PPT 翻页笔改成语音输入遥控器:手里握着翻页笔，按一下开始说话，再按 Enter 发送，大部分时候不用把手放到键盘上。</p>
+<p>天气冷，冻手，南方开空调也难顶，越来越不想打字。</p>
+<p><img decoding="async" loading="lazy" alt="不可能不打字的" src="https://xinlu.ink/assets/images/voice-input-with-ppt-clicker-2-5c84f264bd790001561e7727e719eaf3.jpg" width="616" height="352" class="img_LN5j"></p>
+<p>然而，作为 AI 世代软件工程师，不打字？不可能不打字的，这辈子不可能不打字的，做其它的又不会做，就是搞搞软件和工具这种东西，才能维持得了生活这样子。</p>
+<p><strong>言归正传</strong>，我就在想，能不能够通过物理设备控制语音输入法，至少别再让我长时间打字，只需要偶尔按一下 Enter 和 Backspace。通过手机肯定是可以的，我以前实现过，并且还可以模拟触摸板。但手机那么大，操作不是很方便，至少能够像遥控一样把握得住，这样能空出一只手去操作键盘。</p>
+<p>社区有通过小米遥控器实现 AI 编程的方案，但是我的需求没那么大，再加上小米遥控器的按钮还是有点多，我没办法盲按。</p>
+<p>我想起来在外面做咨询、培训和讲课，手头有一个诺为的 PPT 翻页笔，能盲按，交互很爽；然后就去问客服，能不能够改按键，把翻页笔的按键改成一组快捷键，或者是某一个功能键，去触发语音输入。我将日常使用的 Windows、Linux、MacOS 三类设备键盘布局统一成 MacOS 的了，几个操作系统上按键交互是一样的；另外，我经常写 Markdown 文档和代码，有把一些标点符号在中文状态下转换成英文字符，对按键设计和操作非常熟悉，只要能改键，就能愉快的使用。</p>
+<p><img decoding="async" loading="lazy" alt="Norwii" src="https://xinlu.ink/assets/images/voice-input-with-ppt-clicker-3-85928e3e660504ff35bf34b00504668e.jpg" width="1707" height="1280" class="img_LN5j"></p>
+<p>客服说可以，下载官方的 <a href="https://www.norwii.com/downloads/" target="_blank" rel="noopener noreferrer" class="">Norwii Presenter</a> 自己配置一下。</p>
+<p>于是，安装了 Norwii Presenter，macOS 中开启权限（系统设置 → 隐私与安全性/System Settings → Privacy &amp; Security）：</p>
+<ul>
+<li class="">输入监控 / Input Monitoring</li>
+<li class="">屏幕录制与系统音频 / Screen &amp; System Audio Recording</li>
+<li class="">辅助功能 / Accessibility</li>
+</ul>
+<p>添加 Norwii Presenter 应用，并开启开关，然后启动并配置。</p>
+<p><img decoding="async" loading="lazy" alt="Norwii Presenter 按键操作流程" src="https://xinlu.ink/assets/images/voice-input-with-ppt-clicker-4fbc27a84bdf311eeee5e4fe745f78ad.png" width="1184" height="2542" class="img_LN5j"></p>
+<p>图：按键操作流程。</p>
+<p>将翻页笔上下两个按钮分别改成 F19 和 F20，安装豆包输入法和微信输入法，然后在输入法配置：关闭长按模式，将免按模式配置成翻页笔上的按键，测试通过，体验非常好。</p>
+<p>另外发现这款 PPT 翻页笔支持 Tab 键和 Enter 键，这一下子非常爽了。我在 Antigravity 里面语音输入完，直接按 Enter 键，发起对话，也就是说，我大部分场景下可以不用按计算机的键盘了。</p>
+<p>社区有通过 Karabiner-Elements 实现，以及我日常使用的 Hammerspoon，都不是很推荐，对普通用户来说，上手成本有点高，入门即劝退。</p>
+<p>推荐<a href="https://item.m.jd.com/product/100188298927.html" target="_blank" rel="noopener noreferrer" class="">诺为（NorWii） N95 Plus 蓝牙版 (USB A/C 双头)</a>，官方 GUI 应用程序支持，不需要复杂配置，设备经济实惠，工业设计交互合理，握持感非常好，可以盲按。</p>
+<p>最后，看了本文真有去购买和尝试的<strong>靓仔靓女</strong>，辛苦请跟商家说一下是公众号“硅基开物”推荐的，因为在使用翻页笔控制语音输入的过程中，我构思了一套更适合该场景的交互设计，希望有机会与厂商进一步交流与合作。</p>]]></content>
+        <author>
+            <name>XiangHongAi</name>
+            <uri>https://github.com/xianghongai</uri>
+        </author>
+        <category label="ai" term="ai"/>
+        <category label="agent-nota" term="agent-nota"/>
+        <category label="agents" term="agents"/>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Agent Nota Agents：面向 AI Agent 的配置位置与元数据注册表]]></title>
         <id>https://xinlu.ink/blog/agent-nota-agents/</id>
@@ -147,7 +184,7 @@
         <category label="providers" term="providers"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Agent Weave：一份中立权限规则，织进每一个 AI Coding Agent]]></title>
+        <title type="html"><![CDATA[Agent Weave：多 Agent 权限与 MCP 配置生成]]></title>
         <id>https://xinlu.ink/blog/agent-weave/</id>
         <link href="https://xinlu.ink/blog/agent-weave/"/>
         <updated>2026-10-23T22:27:14.000Z</updated>
@@ -193,7 +230,7 @@
         <category label="pwa" term="pwa"/>
     </entry>
     <entry>
-        <title type="html"><![CDATA[agents-env：一份规则与 Skills，零依赖分发到所有 AI Agent]]></title>
+        <title type="html"><![CDATA[agents-env：一个 AGENTS.md，一个 Skills Folder，分发到每一个 AI Agent]]></title>
         <id>https://xinlu.ink/blog/agents-env/</id>
         <link href="https://xinlu.ink/blog/agents-env/"/>
         <updated>2026-09-18T14:19:53.000Z</updated>
